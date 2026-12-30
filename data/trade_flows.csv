@@ -1,0 +1,11 @@
+partner,import_usd,primary_corridor,alt_corridor,extra_days_if_rerouted
+China,18500000000,Trans-Pacific / Malacca,Direct Pacific,3
+Bangladesh,11200000000,Suez / Red Sea,Cape of Good Hope,12
+Vietnam,9800000000,South China Sea / Malacca,Direct Pacific,4
+India,5600000000,Suez / Red Sea,Cape of Good Hope,11
+Indonesia,4900000000,Malacca Strait,Direct Pacific,3
+Cambodia,3700000000,South China Sea / Malacca,Direct Pacific,4
+Pakistan,2900000000,Suez / Red Sea,Cape of Good Hope,12
+Sri Lanka,1800000000,Suez / Red Sea,Cape of Good Hope,11
+Honduras,1600000000,Nearshore / Caribbean,Direct Overland,1
+Mexico,1400000000,Nearshore / Overland,Direct Rail,0
