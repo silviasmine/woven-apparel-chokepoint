@@ -46,7 +46,7 @@ Exposed share (baseline) for each partner is calculated by $s_i = \frac{m_i}{M_0
 
 HHI is calculated by $\text{HHI}_0 = 10{,}000 \sum_i s_i^2$.
 
-When you toggled the bars on the left, the cut rate is $c = \text{cut\_pct} / 100$ and the reroute rate is $r = \text{reroute\_pct} / 100$.
+When you toggled the bars on the left, the cut rate is $c = \text{cut}\_\text{pct} / 100$ and the reroute rate is $r = \text{reroute}\_\text{pct} / 100$.
 
 Then there's a Boolean set of rows for the partner you selected in Supplier Shock or the partner(s) in Corridor Chokepoint denoted in my codes as $D$ or `disrupted_mask`.
 
